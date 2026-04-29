@@ -1,0 +1,13 @@
+Microservices architecture splits systems into small independent services.
+
+API Gateway handles routing and authentication.
+
+Kafka is used for event-driven communication between services.
+
+Each microservice should have its own database.
+
+Authentication should use JWT or OAuth.
+
+Use caching (Redis) for performance.
+
+Design for scalability and fault tolerance.
